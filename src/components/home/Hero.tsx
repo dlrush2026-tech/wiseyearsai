@@ -22,7 +22,8 @@ export function Hero() {
           </div>
 
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white">
-            AI Training Where <span className="text-gold-metallic">Every Question Matters.</span>
+            Live, Hands-On AI Literacy Training{" "}
+            <span className="text-gold-metallic">where Every Question Matters.</span>
           </h1>
 
           <p className="text-lg sm:text-xl font-serif font-semibold text-white/95">
