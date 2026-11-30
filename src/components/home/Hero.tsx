@@ -31,8 +31,8 @@ export function Hero() {
 
           <div className="rounded-xl border border-gold/30 bg-gold/10 px-5 py-4 backdrop-blur-xs">
             <p className="text-base sm:text-lg font-semibold text-white leading-relaxed">
-              <span className="text-gold">Every participant</span> leaves each class with something
-              they&apos;ve created, tested, and learned to use independently.
+              <span className="text-gold">Wise Years AI</span> trains the mature generation to meet
+              AI with confidence.
             </p>
           </div>
 
