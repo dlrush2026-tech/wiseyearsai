@@ -13,7 +13,7 @@ const testimonials = [
   },
   {
     quote:
-      "Exactly what our mature workforce team needed. Clear, encouraging, and immediately applicable. We're already saving hours every single week.",
+      "I needed to prepare to teach a Bible study on Love, and I was short on time. Dee showed me how to write a prompt that gave me all the information I needed for the class and created a downloadable, editable document, which she had me review. Then she showed me how to turn it into a PowerPoint presentation, since I was presenting to a classroom. I was sooo excited at how quickly it was generated — and it was PURPLE!",
     name: "Linda W.",
     role: "Sunday School Teacher",
     tag: "Workplace Relevance",
