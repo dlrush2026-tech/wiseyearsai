@@ -94,7 +94,9 @@ function AboutPage() {
             <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
               Instead of technical jargon or overwhelming theoretical equations, Dee founded{" "}
               <strong className="text-gray-900">Wise Years Ai</strong> to deliver compassionate,
-              hands-on guidance. She teaches practical prompts, workflow automation, and data safety
+              hands-on guidance. <strong className="text-gray-900">Wise Years AI</strong>&apos;s
+              passion is to help the mature generation meet AI with confidence — in life, at work,
+              in business. She teaches practical prompts, workflow automation, and data safety
               protocols that empower you on day one.
             </p>
 
