@@ -59,7 +59,7 @@ function AboutPage() {
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
               <div className="absolute bottom-4 left-4 right-4 text-white">
                 <span className="text-xs uppercase tracking-widest text-gold font-bold">
-                  Founder &amp; Principal
+                  Founder &amp; Principal Trainer
                 </span>
                 <h4 className="font-serif text-lg font-bold">Deirdre &quot;Dee&quot; Rush</h4>
               </div>
