@@ -29,12 +29,6 @@ export function Hero() {
             Because learning AI shouldn&apos;t leave anyone behind.
           </p>
 
-          <p className="text-base sm:text-lg text-gray-200 leading-relaxed max-w-xl">
-            At Wise Years AI, we believe learning happens by doing. Our patient, instructor-led
-            classes give you the opportunity to ask questions, practice new skills, and discover
-            what AI can help you accomplish at work and in everyday life.
-          </p>
-
           <div className="rounded-xl border border-gold/30 bg-gold/10 px-5 py-4 backdrop-blur-xs">
             <p className="text-base sm:text-lg font-semibold text-white leading-relaxed">
               <span className="text-gold">Every participant</span> leaves each class with something
