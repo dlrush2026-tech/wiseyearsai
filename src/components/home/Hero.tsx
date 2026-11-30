@@ -16,8 +16,8 @@ export function Hero() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <div className="max-w-2xl space-y-6">
           <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-white">
-            Live, Hands-On AI Literacy Training{" "}
-            <span className="text-gold-metallic">where Every Question Matters.</span>
+            Live, Hands-On AI Literacy Training where{" "}
+            <span className="text-gold-metallic">Every Question Matters.</span>
           </h1>
 
           <p className="text-lg sm:text-xl font-serif font-semibold text-white/95">
