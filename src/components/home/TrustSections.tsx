@@ -4,15 +4,6 @@ import { Star, Quote, ShieldCheck, CheckCircle2 } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "Dee made AI feel completely approachable. Our team went from nervous to genuinely excited in just one session. The real-work examples made all the difference.",
-    name: "Maria S.",
-    role: "Nonprofit Program Director",
-    tag: "Approachable Instruction",
-    avatar:
-      "https://vibe.filesafe.space/1793048052107408140/assets/47f03541-e494-4b10-b65e-82c0f4194729.png",
-  },
-  {
-    quote:
       "I'm not a tech person at all, but Dee's training was patient and practical. I left knowing exactly how to use AI for my work every single day.",
     name: "James T.",
     role: "Senior Care Coordinator",
