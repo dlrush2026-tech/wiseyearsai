@@ -15,7 +15,7 @@ const testimonials = [
     quote:
       "Exactly what our mature workforce team needed. Clear, encouraging, and immediately applicable. We're already saving hours every single week.",
     name: "Linda W.",
-    role: "Caregiver Organization Lead",
+    role: "Sunday School Teacher",
     tag: "Workplace Relevance",
     avatar:
       "https://vibe.filesafe.space/1793048052107408140/assets/ad7e36c7-a5a4-4db0-bd2f-95098cdf3efa.png",
