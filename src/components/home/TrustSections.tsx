@@ -15,7 +15,7 @@ const testimonials = [
     quote:
       "I needed to prepare to teach a Bible study on Love, and I was short on time. Dee showed me how to write a prompt that gave me all the information I needed for the class and created a downloadable, editable document, which she had me review. Then she showed me how to turn it into a PowerPoint presentation, since I was presenting to a classroom. I was sooo excited at how quickly it was generated — and it was PURPLE!",
     name: "Linda W.",
-    role: "Sunday School Teacher",
+    role: "Sunday School Teacher, Staff",
     tag: "Workplace Relevance",
     avatar:
       "https://vibe.filesafe.space/1793048052107408140/assets/ad7e36c7-a5a4-4db0-bd2f-95098cdf3efa.png",
