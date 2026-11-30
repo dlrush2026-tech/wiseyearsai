@@ -70,7 +70,7 @@ function AboutPage() {
                 46+ Years IT Expertise
               </span>
               <span className="rounded-full bg-white border border-gray-200 px-3 py-1 text-xs font-semibold text-gray-700 shadow-sm">
-                Certified AI Consultant
+                Certified AI Consultant/Trainer
               </span>
               <span className="rounded-full bg-white border border-gray-200 px-3 py-1 text-xs font-semibold text-gray-700 shadow-sm">
                 Indianapolis, IN
