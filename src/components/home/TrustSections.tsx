@@ -20,6 +20,15 @@ const testimonials = [
     avatar:
       "https://vibe.filesafe.space/1793048052107408140/assets/ad7e36c7-a5a4-4db0-bd2f-95098cdf3efa.png",
   },
+  {
+    quote:
+      "As a travel agent, I was hesitant about AI. Dee's hands-on training showed me exactly how to use it to research destinations, draft itineraries, and respond to clients faster. I feel confident now.",
+    name: "Aileen Brown",
+    role: "Travel Agent Representative",
+    tag: "Greater Confidence",
+    avatar:
+      "https://vibe.filesafe.space/1793048052107408140/assets/40acdde5-2dbd-4802-9c1d-3329f0c4af7d.png",
+  },
 ];
 
 const responsiblePoints = [
