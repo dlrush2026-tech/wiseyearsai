@@ -4,7 +4,7 @@ import { Star, Quote, ShieldCheck, CheckCircle2 } from "lucide-react";
 const testimonials = [
   {
     quote:
-      "As a product manager, I didn't think I needed AI training. Dee's hands-on approach changed that. Now I use AI to draft specs faster, summarize user feedback, and plan roadmaps with real confidence.",
+      "I attended Dee's class and learned so much. She was patient and easy to understand. I wanted to learn how to make good pitch decks for my job — someone else had created a better one than I had during a meeting, and Dee showed me at least 27 different words to use across multiple PowerPoint styles. I walked out with skills I use every day.",
     name: "James T.",
     role: "Product Manager",
     tag: "Practical Learning",
