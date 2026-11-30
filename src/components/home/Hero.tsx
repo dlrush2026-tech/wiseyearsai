@@ -16,8 +16,8 @@ export function Hero() {
       <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <div className="max-w-2xl space-y-6">
           <div className="inline-flex items-center rounded-full border border-gold/40 bg-gold/15 px-4 py-1.5 backdrop-blur-xs">
-            <span className="text-xs font-bold tracking-[0.18em] uppercase text-gold">
-              Live, Hands-on AI Literacy Training for Mature Adults
+            <span className="text-xs font-bold tracking-[0.18em] uppercase text-white">
+              Live, Hands-On AI Literacy Training
             </span>
           </div>
 
