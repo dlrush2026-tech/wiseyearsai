@@ -34,12 +34,11 @@ export function Hero() {
               <span className="text-gold">Wise Years AI</span> trains the mature generation to meet
               AI with confidence.
             </p>
+            <p className="mt-3 pt-3 border-t border-gold/20 text-sm text-gray-200">
+              <span className="font-semibold text-gold">Live instruction.</span> Practical examples.
+              Responsible AI use. No technical background required.
+            </p>
           </div>
-
-          <p className="pt-1 text-sm text-gray-300">
-            <span className="font-semibold text-gold">Live instruction.</span> Practical examples.
-            Responsible AI use. No technical background required.
-          </p>
 
           <div className="flex flex-col sm:flex-row gap-3 pt-2">
             <Link
