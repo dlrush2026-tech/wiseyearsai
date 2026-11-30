@@ -22,7 +22,7 @@ const testimonials = [
   },
   {
     quote:
-      "As a travel agent, I was hesitant about AI. Dee's hands-on training showed me exactly how to use it to research destinations, draft itineraries, and respond to clients faster. I feel confident now.",
+      "I went to Dee's class that TheGrindery sponsored reluctantly. I was afraid of AI and didn't know that I was using AI already. Dee showed me that I have been using AI-driven products for years, then she removed the fears I had. I was able to create a beautiful bio for myself that I was so proud to show others. I am waiting for the next class!",
     name: "Aileen Brown",
     role: "Travel Agent Representative",
     tag: "Greater Confidence",
